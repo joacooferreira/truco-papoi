@@ -331,23 +331,7 @@ body.pc.jugando{background:linear-gradient(#17100b,#0d0907)}
 .ocl{position:absolute;display:flex;bottom:calc(var(--cw)*-.33);left:50%;transform:translateX(-50%)}.ocl img{width:calc(var(--cw)*.34);border-radius:2px;margin:0 1px;box-shadow:0 1px 2px rgba(0,0,0,.5)}
 .ocl.open{z-index:4;bottom:calc(var(--cw)*-.72)}.ocl.open img{width:calc(var(--cw)*.6);margin:0 calc(var(--cw)*-.07)}
 .cuatro #tricks{display:block;position:absolute;inset:0;transform:none!important}
-.cuatro .tk{position:absolute;left:50%;top:50%;width:calc(var(--cw)*2.5);height:calc(var(--cw)*2.72);margin:calc(var(--cw)*-1.36) 0 0 calc(var(--cw)*-1.25);transition:transform .32s cubic-bezier(.2,.8,.3,1),opacity .3s;transform-origin:50% 50%}
-.cuatro .tk img{width:var(--cw)}
-.cuatro .tk .o{left:50%;top:0;margin-left:calc(var(--cw)*-.5)}.cuatro .tk .m{left:50%;bottom:0;margin-left:calc(var(--cw)*-.5)}
-.cuatro .tk .d{right:0;top:50%;margin-top:calc(var(--cw)*-.77)}.cuatro .tk .i{left:0;top:50%;margin-top:calc(var(--cw)*-.77)}
-.cuatro .tk .m{z-index:1}.cuatro .tk .top{z-index:2;box-shadow:0 0 0 3px var(--oro),0 3px 8px rgba(0,0,0,.5)}
-.cuatro .tk.vieja{transform:translate(calc(var(--cw)*-2.24),calc(var(--cw)*1.32)) scale(.4)}.cuatro .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*2.24),calc(var(--cw)*1.32)) scale(.4)}
-.cuatro .tk:not(.viva):not(.vieja){visibility:hidden}
-.cuatro #deck{position:absolute;width:calc(var(--cw)*1.2);transform:none;z-index:2}.cuatro .dk{height:calc(var(--cw)*1.2)}.cuatro .dk img{width:calc(var(--cw)*.78)}.cuatro .dk .mz{left:calc(var(--cw)*.5);clip-path:inset(0 calc(var(--cw)*.2) 0 0 round 5px 0 0 5px)}
 /* El mazo va al lado de quien repartió; las bazas viejas, del lado contrario */
-.cuatro #deck{top:auto;bottom:auto;left:auto;right:auto}
-.cuatro #deck.d0{right:-6px;top:calc(100% + var(--cw)*.2)}.cuatro #deck.d1{left:0;top:calc(var(--cw)*-1.9)}
-.cuatro #deck.d2{right:0;bottom:-4px}.cuatro #deck.d3{left:0;bottom:-4px}
-.cuatro :is(.d2,.d3) .dk{height:calc(var(--cw)*1.2)}.cuatro :is(.d2,.d3) #rol{display:none}
-.cuatro #rol small{font-size:13px}
-.cuatro #table:has(#deck.d0)+#me #hand{transform:translateX(calc(var(--cw)*-.5))}
-.cuatro .tk.vieja{transform:translate(calc(var(--cw)*-2.36),calc(var(--cw)*1.3)) scale(.32)}.cuatro .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*-2.36),calc(var(--cw)*.5)) scale(.32)}
-.cuatro #tricks:has(~#deck.d3) .tk.vieja{transform:translate(calc(var(--cw)*2.36),calc(var(--cw)*1.3)) scale(.32)}.cuatro #tricks:has(~#deck.d3) .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*2.36),calc(var(--cw)*.5)) scale(.32)}
 .lado .say{transform:none;max-width:62vw;left:0;top:calc(var(--cw)*.5)}.der .say{left:auto;right:0}.lado .say span{font-size:23px;padding:6px 14px 7px}
 .lado .emo{left:0;top:-10px}.cuatro #pj1{bottom:8px}
 .pie-sala .big:disabled{background:rgba(255,255,255,.09)!important;box-shadow:none;color:#b9ad97}
@@ -376,19 +360,13 @@ body.pc.jugando{background:linear-gradient(#17100b,#0d0907)}
 body.pc.cuatro{--cw:min(6.4vw,calc((100dvh - 40px)/6.35),150px)}
 .pc.cuatro #mesa>#opp{height:calc(var(--cw)*1.5)}.pc.cuatro #pj1,.pc.cuatro #oc1,.pc.cuatro #hand{transform:none}
 .pc.cuatro #oc1.open{left:calc(50% + var(--cw)*.95);right:auto;bottom:2px}.pc.cuatro #oc1.open img{width:calc(var(--cw)*.78);margin:0 3px}
-.pc.cuatro #table{margin-top:14px;padding:0}.pc.cuatro .tk{margin-top:calc(var(--cw)*-1.28)}
+.pc.cuatro #table{margin-top:14px;padding:0}
 .pc.cuatro .lado{width:calc(var(--cw)*1.7)}.pc.cuatro .izq{left:2%}.pc.cuatro .der{right:2%}.pc.cuatro .pjl{height:calc(var(--cw)*1.75)}.pc.cuatro .lado .placa{top:calc(var(--cw)*1.66)}.pc.cuatro .lado{height:calc(var(--cw)*2)}
 .pc.cuatro .placa{font-size:18px;padding:3px 12px}
-.pc.cuatro #deck{width:calc(var(--cw)*1.7)}.pc.cuatro .dk .mz{left:calc(var(--cw)*.62);clip-path:none}
-.pc.cuatro #deck.d0{right:auto;left:calc(50% + var(--cw)*2.3);top:calc(100% + var(--cw)*.05)}.pc.cuatro #deck.d1{left:calc(50% - var(--cw)*3.5);top:calc(var(--cw)*-1.05)}
-.pc.cuatro #deck.d2{right:calc(2% + var(--cw)*1.9);bottom:auto;top:calc(var(--cw)*.35)}.pc.cuatro #deck.d3{left:calc(2% + var(--cw)*1.9);bottom:auto;top:calc(var(--cw)*.35)}
-.pc.cuatro #table:has(#deck.d0)+#me #hand{transform:none}
-.pc.cuatro #rol{font-size:17px;margin-top:4px}.pc.cuatro :is(.d2,.d3) #rol{display:block}
-.pc.cuatro #tricks .tk.vieja{transform:translate(calc(var(--cw)*-3.05),calc(var(--cw)*1.15)) scale(.42)!important}.pc.cuatro #tricks .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*3.05),calc(var(--cw)*1.15)) scale(.42)!important}
 .pc.cuatro #pj0{height:calc(var(--cw)*1.75)}
 .pc.cuatro #emo1{left:calc(50% - var(--cw)*1.6)}
 .izq .say{left:calc(var(--cw)*1.22);right:auto}.der .say{right:calc(var(--cw)*1.22);left:auto}.lado .say{top:calc(var(--cw)*.3);max-width:44vw}.pc .lado .say{max-width:24vw}
-.celu.cuatro .d0 #rol small{display:none}.cuatro .placa{padding:2px 7px}
+.cuatro .placa{padding:2px 7px}
 
 #bPerfil{align-self:flex-end;display:flex;align-items:center;gap:9px;background:rgba(12,8,5,.72);border-radius:26px;padding:4px 16px 4px 5px;box-shadow:inset 0 0 0 1.5px rgba(242,194,48,.45);text-align:left;margin:0!important}#bPerfil b,#bPerfil small{display:block;line-height:1.1}#bPerfil small{color:#eadfc6;font-size:14px}#bPerfil small:empty{display:none}
 #pfC{width:40px;height:40px;border-radius:50%;overflow:hidden;background:var(--felt);display:block}#pfC .cara{height:50px;margin:-1px 0 0 -2px}
@@ -396,5 +374,47 @@ body.pc.cuatro{--cw:min(6.4vw,calc((100dvh - 40px)/6.35),150px)}
 #fCuenta{display:grid;gap:14px;margin:12px 0}#cNom{border:0;border-radius:8px;background:var(--deep);min-height:50px;padding:0 14px;font-size:20px;font-weight:700;text-align:center}#fCuenta .pjs button{height:70px}
 .yo{display:grid;justify-items:center;gap:4px}.yo .cara{height:104px}.yo b{font:italic 800 30px/1 Asap}
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 6px;text-align:center;margin:14px 0}.nums strong{display:block;font:italic 800 28px/1 Asap;color:var(--oro)}.nums span{font-size:14px;line-height:1.1;color:var(--dim);display:block;margin-top:3px}
-.pc.cuatro #tricks .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*-3.05),calc(var(--cw)*.02)) scale(.42)!important}
-.pc.cuatro #tricks:has(~#deck.d3) .tk.vieja{transform:translate(calc(var(--cw)*3.05),calc(var(--cw)*1.15)) scale(.42)!important}.pc.cuatro #tricks:has(~#deck.d3) .tk.vieja+.tk.vieja{transform:translate(calc(var(--cw)*3.05),calc(var(--cw)*.02)) scale(.42)!important}
+
+#jugadas{position:fixed;inset:0;z-index:18!important;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:14px;overflow:auto}
+#jugadas>div{background:#1b120b;border-radius:14px;box-shadow:0 0 0 1.5px rgba(242,194,48,.5),0 10px 30px rgba(0,0,0,.6);padding:14px 16px 18px;width:min(420px,100%);position:relative}
+#jugadas h3{font:italic 800 24px/1 Asap;color:var(--oro);margin:14px 0 10px;min-height:44px;display:flex;align-items:center}#jugadas h3:first-child{margin-top:0}
+.mu{float:right;margin-top:-54px;display:flex;align-items:center;gap:6px;flex-direction:row-reverse;font-size:14px;color:#cbbfa4}.mu img{width:29px;border-radius:3px}
+.fj{display:grid;grid-template-columns:62px repeat(4,1fr);gap:6px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,220,160,.16);position:relative}.fj>b{font-size:16px;color:#eadfc6}.fj em{position:absolute;left:0;bottom:10px;font-style:normal;font-size:14px;color:#cbbfa4}
+.fj figure{text-align:center;min-width:0}.fj figure img{width:100%;max-width:54px;margin:auto;border-radius:4px}.fj .nada{aspect-ratio:1/1.54;border:1.5px dashed rgba(255,220,160,.25)}.fj .top img{box-shadow:0 0 0 3px var(--oro)}.fj figcaption{font-size:13px;color:#e58a7d;margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fj .mio figcaption{color:#f0c955}
+
+/* De a cuatro: cada uno apila lo suyo, corrido para leer las de atrás */
+body.cuatro:not(.pc){--cw:clamp(42px,min(16.4vw,calc((100dvh - env(safe-area-inset-top) - 322px)/6.5)),96px)}
+.cuatro{--pw:calc(var(--cw)*.86)}.pc.cuatro{--pw:calc(var(--cw)*1.02)}
+.cuatro #table{cursor:pointer}
+.cuatro .tk{position:absolute;inset:0;height:auto;transform:none!important;pointer-events:none}
+.cuatro .tk .pc{position:absolute;width:var(--pw);--s:calc(var(--pw)*.36)}
+.cuatro .tk img{position:static;width:100%;border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.14);transition:filter .25s,box-shadow .2s}
+.cuatro .tk:nth-child(1){--k:-1}.cuatro .tk:nth-child(2){--k:0}.cuatro .tk:nth-child(3){--k:1}
+.cuatro .tk .o,.cuatro .tk .m{left:calc(50% - var(--pw)/2 + var(--k)*var(--s))}.cuatro .tk .o{top:0}.cuatro .tk .m{bottom:0}
+.cuatro .tk .i{left:calc(var(--cw)*1.3 + (var(--k) + 1)*var(--s))}.cuatro .tk .d{right:calc(var(--cw)*1.3 + (1 - var(--k))*var(--s))}.cuatro .tk .i,.cuatro .tk .d{top:calc(50% - var(--pw)*.77)}
+.cuatro .tk .o{z-index:1}.cuatro .tk .i,.cuatro .tk .d{z-index:2}.cuatro .tk .m{z-index:3}
+.cuatro .tk.done .top img{box-shadow:0 0 0 3px var(--oro),0 3px 8px rgba(0,0,0,.5)}.cuatro .tk .lose{filter:none}.cuatro .tk.done .lose img{filter:brightness(.72)}
+.cuatro .tk.vieja .top img,.cuatro .tk.vieja .lose img{filter:brightness(.86);box-shadow:0 1px 3px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.14)}
+.cuatro .tk span{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;padding:3px 12px}.cuatro .tk.vieja span{display:none}
+.chapa{position:absolute;left:0;top:0;display:grid;justify-items:center;gap:1px;background:#fffaf0;color:#1b120b;font:700 14px/1 Asap;padding:3px 2px 4px;border-radius:5px 0 5px 0;width:calc(var(--pw)*.36);box-shadow:1px 1px 2px rgba(0,0,0,.35);font-variant-numeric:tabular-nums}
+.chapa i{mix-blend-mode:multiply;width:14px;height:14px;background:url(palos.webp) 0 0/400% 100% no-repeat}.chapa.b i{background-position-x:33.33%}.chapa.e i{background-position-x:66.67%}.chapa.c i{background-position-x:100%}
+.cuatro .tk.vieja .top .chapa{background:var(--oro)}
+.pc.cuatro .chapa{font-size:20px}.pc.cuatro .chapa i{width:21px;height:21px}
+/* La muestra dada vuelta y el mazo cruzado arriba, a la derecha de quien repartió */
+.cuatro #deck{position:absolute;inset:auto;width:calc(var(--mw)*1.54);--mw:calc(var(--cw)*.76);transform:none;z-index:3;text-align:center}
+.cuatro .dk{position:relative;width:calc(var(--mw)*1.54);height:calc(var(--mw)*1.68)}
+.cuatro .dk #muestra{position:absolute;width:var(--mw);left:calc(var(--mw)*.27);top:0;border-radius:4px}
+.cuatro .dk .mz{position:absolute;width:var(--mw);left:calc(var(--mw)*.27);top:calc(var(--mw)*.41);transform:rotate(90deg);clip-path:none;filter:none;border-radius:4px;box-shadow:2px 0 0 #fff,3px 0 0 rgba(0,0,0,.4),5px 0 0 #fff,6px 0 0 rgba(0,0,0,.4)}
+#mch{position:absolute;left:calc(var(--mw)*.27);top:0}#mch .chapa{width:20px}#mch:empty{display:none}
+.cuatro #rol{font-size:14px;margin-top:3px;line-height:1.05}.cuatro #rol b{display:none}.cuatro #rol small{font-size:13px}
+.cuatro:not(.pc) #deck.d0{right:-6px;top:calc(100% + 12px)}.cuatro:not(.pc) #deck.d1{left:calc(50% - var(--cw)*2.75);top:calc(var(--cw)*-1.72)}
+.cuatro:not(.pc) #deck.d2{right:-6px;top:calc(var(--cw)*2.06)}.cuatro:not(.pc) #deck.d3{left:-6px;top:calc(var(--cw)*2.06)}
+.cuatro:not(.pc) #hand button,.cuatro:not(.pc) #hand .suelta{width:calc(var(--cw)*1.1)}.cuatro:not(.pc) #hand{gap:6px;min-height:calc(var(--cw)*1.1*1.54);transition:transform .25s}
+.cuatro:not(.pc) #table:has(#deck.d0,#deck.d2)+#me #hand{transform:translateX(calc(var(--cw)*-.34))}.cuatro:not(.pc) #table:has(#deck.d3)+#me #hand{transform:translateX(calc(var(--cw)*.34))}
+.cuatro .placa.dio::after{content:"repartió";font:700 13px/1 Asap;border:1px solid rgba(255,235,200,.6);color:#ffe9b8;border-radius:4px;padding:1px 4px}
+body.apaisado.cuatro{--cw:clamp(40px,calc((100dvh - 24px)/6),84px)}
+.pc.cuatro #deck.d0{left:calc(50% + var(--cw)*2.35);top:calc(100% + var(--cw)*.1)}.pc.cuatro #deck.d1{left:calc(50% - var(--cw)*3.1);top:calc(var(--cw)*-1.3)}
+.pc.cuatro #deck.d2{right:calc(2% + var(--cw)*.1);top:calc(var(--cw)*2.35)}.pc.cuatro #deck.d3{left:calc(2% + var(--cw)*.1);top:calc(var(--cw)*2.35)}
+.pc.cuatro .tk .i{left:calc(2% + var(--cw)*1.85 + (var(--k) + 1)*var(--s))}.pc.cuatro .tk .d{right:calc(2% + var(--cw)*1.85 + (1 - var(--k))*var(--s))}.pc.cuatro #pj0{left:auto;right:calc(50% + var(--cw)*2.4)}
+.cuatro:not(.pc) .placa.dio::after{content:none}
+.celu #st{padding-right:22px;padding-left:22px}
