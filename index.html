@@ -50,9 +50,9 @@
 
 <main id="mesa" hidden>
   <header>
-    <div class="side" id="s0"><b><div class="mini0" data-pj="0"></div><span class="nom0">Vos</span><i id="n0">0</i></b><div class="fos" id="f0"></div></div>
+    <div class="side" id="s0"><b><div class="mini0" data-pj="0"></div><span class="nom0">Vos</span><i id="n0">0</i><em class="fl" id="fl0" hidden title="Cantó flor">🌸</em></b><div class="fos" id="f0"></div></div>
     <div class="tools"><button class="ico bAyuda" aria-label="Reglas"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.4c-.6.3-.9.7-.9 1.4M12 16.6v.1"/></svg></button><button class="ico" id="bAjustes" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div>
-    <div class="side r" id="s1"><b><i id="n1">0</i><span class="nom1">Rival</span></b><div class="fos" id="f1"></div></div>
+    <div class="side r" id="s1"><b><em class="fl" id="fl1" hidden title="Cantó flor">🌸</em><i id="n1">0</i><span class="nom1">Rival</span></b><div class="fos" id="f1"></div></div>
   </header>
   <section id="opp" aria-label="Rival"><div id="pj1" data-pj="1"></div><div id="oppCards"></div><p id="oppOff" hidden><span class="nomR">Tu rival</span> se desconectó. El reloj queda en pausa hasta que vuelva.</p><div class="say" id="say1" aria-live="polite"></div><div class="emo" id="emo1"></div></section>
   <div id="pano" aria-hidden="true"></div>
@@ -60,6 +60,7 @@
     <div id="tricks"></div>
     <div id="deck"><div class="dk"><img id="muestra" class="cf" alt=""><img class="mz" alt="Mazo"></div><span id="rol"></span></div>
     <p id="sinRed" hidden>Te quedaste sin conexión. Cuando vuelva, seguís donde estabas.</p>
+    <div id="florB" hidden aria-live="assertive"></div>
     <div id="gain" aria-live="polite"></div>
   </section>
   <section id="me" aria-label="Tus cartas"><div id="pj0" data-pj="0"></div><div id="hand"></div><div class="say" id="say0"></div><div class="emo" id="emo0"></div></section>
