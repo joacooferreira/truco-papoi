@@ -22,26 +22,25 @@
   <div class="hero" aria-hidden="true"><div id="heroPj"></div><div class="fan"><img class="cf" src="b1.webp" alt=""><img class="cf" src="o2.webp" alt=""><img class="cf" src="e1.webp" alt=""></div></div>
   <h1>Truco Papoi</h1>
   <button class="big" id="volver" hidden>Volver a la partida</button>
-  <form id="crear">
-    <fieldset><legend>Tu personaje</legend><div class="pjs"></div></fieldset>
-    <fieldset><legend>A cuántos puntos</legend>
-      <div class="seg"><label><input type="radio" name="pts" value="20"><span>20</span></label><label><input type="radio" name="pts" value="30"><span>30</span></label><label><input type="radio" name="pts" value="40" checked><span>40</span></label></div>
-    </fieldset>
-    <fieldset><legend>Tiempo por jugada</legend><div class="seg"><label><input type="radio" name="time" value="15"><span>15 s</span></label><label><input type="radio" name="time" value="30" checked><span>30 s</span></label><label><input type="radio" name="time" value="60"><span>60 s</span></label><label><input type="radio" name="time" value="0"><span>Libre</span></label></div></fieldset>
-    <label class="row"><span>Jugar con flor</span><input type="checkbox" class="sw" name="flor" checked></label>
-    <button class="big" id="bCrear">Crear sala</button>
-  </form>
+  <button class="big" id="bCrear">Crear sala</button>
+  <p class="hint">¿Te invitaron? Abrí el link que te pasaron o poné el código acá abajo.</p>
   <details id="codigo"><summary>Tengo un link o un código</summary><form id="fCod"><input id="tCod" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Link o código de la sala" placeholder="Pegalo acá"><button>Entrar</button></form></details>
   <div class="links"><button class="bAyuda">Reglas</button><button class="bInst" hidden>Instalar como app</button></div>
 </main>
 
-<main id="espera" class="screen" hidden>
-  <div class="fan" aria-hidden="true"><img class="mz" alt=""><img class="mz" alt=""><img class="mz" alt=""></div>
-  <h2 id="esperaT">Falta tu rival</h2>
-  <p id="esperaP">Pasale este link. Cuando lo abra, se reparten las cartas.</p>
-  <output id="link"></output>
-  <button class="big" id="share">Pasar el link</button>
-  <button class="big quiet" id="copy">Copiar</button>
+<main id="espera" class="screen sala" hidden>
+  <div class="duelo"><div class="seat"><div class="sp" data-pj="0"></div><input id="nombre" maxlength="14" autocomplete="off" enterkeyhint="done" aria-label="Tu nombre" placeholder="Tu nombre"></div><i>vs</i><div class="seat vacia" id="seat1"><div class="sp" data-pj="1"></div><b id="rnom">Falta tu rival</b><small id="rst"></small></div></div>
+  <div id="invitar"><output id="link"></output><div class="two"><button class="big" id="share">Pasar el link</button><button class="big quiet" id="copy">Copiar</button></div></div>
+  <div class="opc">
+    <fieldset><legend>Tu personaje</legend><div class="pjs"></div></fieldset>
+    <fieldset><legend>Tu mazo</legend><div class="mazos"></div></fieldset>
+    <fieldset><legend>Tu mesa</legend><div class="colores"></div></fieldset>
+    <div id="opcHost"><fieldset><legend>A cuántos puntos</legend><div class="seg"><label><input type="radio" name="pts" value="20"><span>20</span></label><label><input type="radio" name="pts" value="30"><span>30</span></label><label><input type="radio" name="pts" value="40"><span>40</span></label></div></fieldset>
+    <fieldset><legend>Tiempo por jugada</legend><div class="seg"><label><input type="radio" name="time" value="15"><span>15 s</span></label><label><input type="radio" name="time" value="30"><span>30 s</span></label><label><input type="radio" name="time" value="60"><span>60 s</span></label><label><input type="radio" name="time" value="0"><span>Libre</span></label></div></fieldset>
+    <label class="row"><span>Jugar con flor</span><input type="checkbox" class="sw" id="flor1"></label></div>
+    <p class="hint" id="opcGuest"></p>
+  </div>
+  <div class="pie-sala"><button class="big" id="empezar">Empezar</button></div>
 </main>
 
 <main id="aviso" class="screen" hidden>
@@ -51,11 +50,11 @@
 
 <main id="mesa" hidden>
   <header>
-    <div class="side" id="s0"><b><div class="mini0" data-pj="0"></div><span>Vos</span><i id="n0">0</i></b><div class="fos" id="f0"></div></div>
+    <div class="side" id="s0"><b><div class="mini0" data-pj="0"></div><span class="nom0">Vos</span><i id="n0">0</i></b><div class="fos" id="f0"></div></div>
     <div class="tools"><button class="ico bAyuda" aria-label="Reglas"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.4c-.6.3-.9.7-.9 1.4M12 16.6v.1"/></svg></button><button class="ico" id="bAjustes" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div>
-    <div class="side r" id="s1"><b><i id="n1">0</i><span>Rival</span></b><div class="fos" id="f1"></div></div>
+    <div class="side r" id="s1"><b><i id="n1">0</i><span class="nom1">Rival</span></b><div class="fos" id="f1"></div></div>
   </header>
-  <section id="opp" aria-label="Rival"><div id="pj1" data-pj="1"></div><div id="oppCards"></div><p id="oppOff" hidden>Tu rival se desconectó. El reloj queda en pausa hasta que vuelva.</p><div class="say" id="say1" aria-live="polite"></div><div class="emo" id="emo1"></div></section>
+  <section id="opp" aria-label="Rival"><div id="pj1" data-pj="1"></div><div id="oppCards"></div><p id="oppOff" hidden><span class="nomR">Tu rival</span> se desconectó. El reloj queda en pausa hasta que vuelva.</p><div class="say" id="say1" aria-live="polite"></div><div class="emo" id="emo1"></div></section>
   <div id="pano" aria-hidden="true"></div>
   <section id="table" aria-label="Mesa">
     <div id="tricks"></div>
@@ -78,7 +77,7 @@
   <aside id="chat" aria-label="Chat" hidden><div class="hd"><h2>Chat</h2><button class="ico" data-close="chat" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="msgs"></div><div id="frases"></div><form id="fChat"><input id="tChat" maxlength="200" autocomplete="off" enterkeyhint="send" aria-label="Mensaje" placeholder="Escribí algo"><button>Enviar</button></form></aside>
   <div id="fin" hidden><div>
     <h2></h2><p id="finP"></p>
-    <div class="podio"><div><div class="fp" data-pj="0"></div><b>Vos</b><ul id="pr0"></ul></div><div><div class="fp" data-pj="1"></div><b>Rival</b><ul id="pr1"></ul></div></div>
+    <div class="podio"><div><div class="fp" data-pj="0"></div><b class="nom0">Vos</b><ul id="pr0"></ul></div><div><div class="fp" data-pj="1"></div><b class="nom1">Rival</b><ul id="pr1"></ul></div></div>
     <section id="mentira"><h3>La mejor mentira</h3><div id="rp"><div class="rpj"></div><div class="rcs"></div><div class="rsay"></div></div><p id="rpT"></p><button class="big quiet" id="rpB">Ver de nuevo</button></section>
     <button class="big" id="revancha">Revancha</button><button class="big quiet" id="cerrarFin">Ver la mesa</button>
   </div></div>
@@ -92,9 +91,9 @@
     <button class="big no" id="reiniciar">Reiniciar partida</button><p class="hint" id="reHint">Los dos vuelven a 0 con las opciones de arriba. Solo vos ves este botón.</p>
     <button class="big quiet" id="share2">Pasar el link de nuevo</button>
   </section>
-  <section><h3>Tu personaje</h3><div class="pjs"></div></section>
-  <section><h3>Tu mazo</h3><div id="mazos"></div></section>
-  <section><h3>Mesa</h3><div id="colores"></div></section>
+  <section><h3>Tu personaje</h3><label class="row"><span>Nombre</span><input id="nombre2" maxlength="14" autocomplete="off" aria-label="Tu nombre" placeholder="Tu nombre"></label><div class="pjs"></div></section>
+  <section><h3>Tu mazo</h3><div class="mazos"></div></section>
+  <section><h3>Mesa</h3><div class="colores"></div></section>
   <section><h3>Sonido</h3>
     <label class="row"><span>Música</span><input type="checkbox" class="sw" data-s="musica"></label>
     <label class="row"><span>Volumen de la música</span><input type="range" min="0" max="100" data-s="volumen"></label>
